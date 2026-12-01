@@ -6,8 +6,8 @@ const Icon = require(script.Parent.Parent.topbarplus)
 const icon = Icon.new()
 icon:modifyTheme({
 	{ "IconLabel", "AutoLocalize", false },
-	{ "PaddingLeft", "Size", UDim2.new(0, 4, 1, 0) },
-	{ "PaddingRight", "Size", UDim2.new(0, 4, 1, 0) },
+	{ "PaddingLeft", "Size", UDim2.new(0, 3, 1, 0) },
+	{ "PaddingRight", "Size", UDim2.new(0, 3, 1, 0) },
 	{ "IconLabel", "TextSize", 24 },
 })
 icon:setLabel("backpack")
