@@ -10,7 +10,7 @@ Purse is a fork of the [default Roblox backpack] decoupled from the CoreGui, all
 
 Purse is not a major improvement over the CoreGui backpack; it is a copy of it, so developers can iterate on it themselves. There are no additional features beyond what the CoreGui backpack provides.
 
-  [default Roblox backpack]: https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/roblox/scripts/CoreScripts/Modules/BackpackScript.lua
+  [default Roblox backpack]: https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/HEAD/scripts/CoreScripts/Modules/BackpackScript.lua
 
 ## Demo
 
