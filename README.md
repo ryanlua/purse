@@ -28,4 +28,4 @@ Mirroring `829cb13cc98870ddbcf4ba6bd48b774a87ae549f` on the [Roblox Client Track
 
 ## License
 
-Purse is available under the Apache 2.0 license. See [LICENSE.md](LICENSE.md) for details.
+Purse is available under the Apache 2.0 license. See [LICENSE](LICENSE) for details.
