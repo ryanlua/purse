@@ -1,6 +1,6 @@
 [package]
 name = "ryanlua/purse"
-description = "CoreGui decoupled Roblox default backpack"
+description = "A CoreGui-decoupled fork of Roblox's default backpack"
 version = "1.2.1"
 license = "Apache-2.0"
 authors = ["Ryan Luu <ryan.luu@ryanluu.dev>"]

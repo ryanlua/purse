@@ -68,7 +68,7 @@ Purse uses [RunContext] to run anywhere, so you do not need to move it from [Wor
 
     !!! info
 
-        Binary (`.rbxm`) and XML (`.rbxmx`) model files contain the exact same model. `.rbxm` is a smaller file size to download.
+        Binary (`.rbxm`) and XML (`.rbxmx`) model files contain the exact same model. `.rbxm` has a smaller file size.
 
 1. Open Roblox Studio and create a new place or open an existing place.
 

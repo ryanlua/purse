@@ -1,6 +1,6 @@
-Purse is a sub project of [Satchel], another backpack system designed to improve on Roblox's implementation. While both aim to be a backpack system, the design principles of each are different.
+Purse is a subproject of [Satchel], another backpack system designed to improve on Roblox's implementation. While both aim to be a backpack system, the design principles of each are different.
 
-The basic distinction is that **Purse aims to be as close to the CoreGui** while **Satchel aims to be an improvement over the CoreGui**.
+The basic distinction is that **Purse aims to be as close to the CoreGui as possible** while **Satchel aims to be an improvement over the CoreGui**.
 
   [Satchel]: https://satchel.luau.page
 
