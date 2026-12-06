@@ -40,15 +40,9 @@ if not RunService:IsStudio() and RunService:IsClient() then
 end
 
 -- Check for updates. You may modify the below
-local latestVersion: string?
-
 const success, result = pcall(function()
 	return MarketplaceService:GetProductInfoAsync(ASSET_ID)
 end)
-
-if success then
-	latestVersion = string.match(result.Name, "v(%d+%.%d+%.%d+)")
-end
 
 const function isNewerVersion(latest: string, current: string): boolean
 	const latestParts, currentParts = latest:split("."), current:split(".")
@@ -61,8 +55,12 @@ const function isNewerVersion(latest: string, current: string): boolean
 	return false
 end
 
-if latestVersion and isNewerVersion(latestVersion, VERSION) then
-	warn(
-		`A new version of Purse (v{VERSION} -> v{latestVersion}) is available: https://create.roblox.com/store/asset/{ASSET_ID}`
-	)
+if success then
+	if const latestVersion = string.match(result.Name, "v(%d+%.%d+%.%d+)") then
+		if isNewerVersion(latestVersion, VERSION) then
+			warn(
+				`A new version of Purse (v{VERSION} -> v{latestVersion}) is available: https://create.roblox.com/store/asset/{ASSET_ID}`
+			)
+		end
+	end
 end
