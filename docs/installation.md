@@ -59,7 +59,7 @@ Purse uses [RunContext] to run anywhere, so you do not need to move it from [Wor
 
   [Toolbox]: https://create.roblox.com/docs/projects/assets/toolbox
   [Explorer]: https://create.roblox.com/docs/studio/explorer
-  [Command Bar]: https://create.roblox.com/docs/studio/ui-overview#command-bar
+  [Command Bar]: https://create.roblox.com/docs/studio/overview#command-bar
   [sandboxed by default]: https://devforum.roblox.com/t/4634642
 
 ## GitHub Releases
