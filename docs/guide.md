@@ -101,7 +101,7 @@ icon:bindToggleKey(Enum.KeyCode.I) -- (1)!
 
 1.  Changed from backquote <kbd>\`</kbd> key `#!lua Enum.KeyCode.Backquote` to <kbd>I</kbd> key `#!lua Enum.KeyCode.I`
 
-![Screenshot of the hotbar with a slot equipped with a red selection outline](assets/inventory-key-caption.svg){ width="552" }
+![Screenshot of the inventory icon with the inventory toggle key changed to <kbd>I</kbd>](assets/inventory-key-caption.svg){ width="552" }
 /// caption
 Topbar icon with inventory toggle key changed to <kbd>I</kbd>
 ///
