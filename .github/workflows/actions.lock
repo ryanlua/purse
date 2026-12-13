@@ -17,7 +17,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.2'
         - 'compeydev/setup-rokit@v0.2.1'
-        - 'ryanlua/update-roblox-asset@v0.1.0'
+        - 'ryanlua/update-roblox-asset@v0.1.1'
         - 'softprops/action-gh-release@v3.0.5'
 dependencies:
     'actions/cache@v5':
@@ -74,9 +74,9 @@ dependencies:
         repo_id: 828966357
         uses:
             - 'actions/cache@v5'
-    'ryanlua/update-roblox-asset@v0.1.0':
-        ref: 'v0.1.0'
-        commit: 'sha1-eedb89019fe6bd7bfff8ddc328b124b7c8aa5a4f'
+    'ryanlua/update-roblox-asset@v0.1.1':
+        ref: 'v0.1.1'
+        commit: 'sha1-8d1a8cbce54d3bff0e1f646163caa2e334a9bfd7'
         owner_id: 80087248
         repo_id: 1224065501
     'softprops/action-gh-release@v3.0.5':

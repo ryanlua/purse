@@ -36,7 +36,7 @@ jobs:
           wally login --token ${{ secrets.WALLY_AUTH_TOKEN }}
           wally publish
       - name: Publish to Roblox
-        uses: ryanlua/update-roblox-asset@v0.1.0
+        uses: ryanlua/update-roblox-asset@v0.1.1
         with:
           api-key: ${{ secrets.OPEN_CLOUD_API_KEY }}
           asset-id: 112061170330936
