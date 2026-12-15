@@ -1,7 +1,5 @@
 Purse unlocks APIs for the CoreGui backpack which were previously locked to other CoreGui scripts. To access the APIs, simply require Purse like any other [module script].
 
-  [module script]: https://create.roblox.com/docs/reference/engine/classes/ModuleScript
-
 ## Methods
 
 The following code sample, placed within a child `LocalScript` of a `GuiButton`, uses [`OpenClose()`](#openclose) to toggle the inventory on the button's `Activated` event.
@@ -142,6 +140,7 @@ BackpackItemRemoved(): BindableEvent
 
 Fires when an item is removed from the backpack.
 
-  [BindableEvent]: https://create.roblox.com/docs/reference/engine/classes/BindableEvent
-  [boolean]: https://create.roblox.com/docs/luau/booleans
-  [string]: https://create.roblox.com/docs/luau/strings
+[BindableEvent]: https://create.roblox.com/docs/reference/engine/classes/BindableEvent
+[boolean]: https://create.roblox.com/docs/luau/booleans
+[module script]: https://create.roblox.com/docs/reference/engine/classes/ModuleScript
+[string]: https://create.roblox.com/docs/luau/strings
