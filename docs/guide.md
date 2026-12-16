@@ -88,7 +88,7 @@ Your explorer window should look similar to the following when you disable the `
 
 !!! warning
 
-    If you do not enable the `ContextAction` script, players will not be able to open the backpack since the topbar icon, which handles binding, is disabled and Purse will be disabled unless another script requires it.
+    If you do not enable the `ContextAction` script, players will not be able to open the inventory, since the topbar icon handles the key binding. Purse will not run unless another script requires it.
 
 ## Changing Inventory Key
 
@@ -118,7 +118,7 @@ ContextActionService:BindAction(ACTION_NAME, handleAction, false, Enum.KeyCode.I
 
 1. Changed from backquote <kbd>\`</kbd> key `#!lua Enum.KeyCode.Backquote` to <kbd>I</kbd> key `#!lua Enum.KeyCode.I`
 
-If you do not want any key to be bound to toggling the inventory, delete the line that binds the inventory toggle in whichever `TopbarIcon` or `ContextAction` script you use.
+If you do not want any key to be bound to toggling the inventory, delete the line that binds the inventory toggle in the `TopbarIcon` or `ContextAction` script you use.
 
 [ContextAction]: https://github.com/ryanlua/purse/blob/HEAD/src/ContextAction.client.luau
 [TopbarIcon]: https://github.com/ryanlua/purse/blob/HEAD/src/TopbarIcon.client.luau
