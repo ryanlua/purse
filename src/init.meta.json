@@ -27,6 +27,13 @@
       ]
     },
     "SearchBackgroundTransparency": 0.15,
+    "SlotBackgroundColor3": {
+      "Color3": [
+        0.19215687,
+        0.19215687,
+        0.19215687
+      ]
+    },
     "SlotEquipColor3": {
       "Color3": [
         0.3529412,

@@ -71,7 +71,7 @@ local BACKGROUND_COLOR = script:GetAttribute("BackgroundColor3") or Color3.new(3
 local VR_FADE_TIME = 1
 local VR_PANEL_RESOLUTION = 64
 
-local SLOT_DRAGGABLE_COLOR = Color3.new(49 / 255, 49 / 255, 49 / 255)
+local SLOT_DRAGGABLE_COLOR = script:GetAttribute("SlotBackgroundColor3") or Color3.new(49 / 255, 49 / 255, 49 / 255) -- ROBLOX deviation: use attributes instead of hardcoded values
 local SLOT_EQUIP_COLOR = script:GetAttribute("SlotEquipColor3") or Color3.new(90 / 255, 142 / 255, 233 / 255) -- ROBLOX deviation: use attributes instead of hardcoded values
 local SLOT_EQUIP_THICKNESS = script:GetAttribute("SlotEquipThickness") or 0.1 -- Relative -- ROBLOX deviation: use attributes instead of hardcoded values
 local SLOT_FADE_LOCKED_DEFAULT = script:GetAttribute("BackgroundTransparency") or 0.50 -- Locked means undraggable -- ROBLOX deviation: use attributes instead of hardcoded values
