@@ -2,18 +2,20 @@
   "name": "Purse",
   "emitLegacyScripts": false,
   "tree": {
-    "$className": "ModuleScript",
+    "$path": "src",
     "$properties": {
-      "Source": "return require(script.Packages[\"purse\"])\n",
       "Capabilities": {
         "SecurityCapabilities": 9007428533750528
       },
       "Sandboxed": false
     },
     "Packages": {
-      "$path": "Packages",
-      "purse": {
-        "$path": "default.project.json"
+      "$path": "Packages"
+    },
+    ".config": {
+      "$className": "ModuleScript",
+      "$properties": {
+        "Source": "return {\n\tluau = {\n\t\taliases = {\n\t\t\tPackages = \"./Packages\",\n\t\t},\n\t},\n}\n"
       }
     }
   }

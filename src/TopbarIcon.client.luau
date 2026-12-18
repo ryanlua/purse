@@ -1,7 +1,7 @@
 --!strict
 
 const BackpackScript = require(script.Parent)
-const Icon = require(script.Parent.Parent.topbarplus)
+const Icon = require("@Packages/topbarplus")
 
 const icon = Icon.new()
 icon:modifyTheme({

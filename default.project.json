@@ -2,6 +2,12 @@
   "name": "Purse",
   "emitLegacyScripts": false,
   "tree": {
-    "$path": "src"
+    "$path": "src",
+    ".config": {
+      "$className": "ModuleScript",
+      "$properties": {
+        "Source": "return {\n\tluau = {\n\t\taliases = {\n\t\t\tPackages = \"..\",\n\t\t},\n\t},\n}\n"
+      }
+    }
   }
 }
