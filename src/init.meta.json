@@ -13,17 +13,7 @@
     },
     "SlotSize": 60,
     "SlotSizeLarge": 100,
-    "TextSize": {
-      "EnumItem": {
-        "type": "FontSize",
-        "value": 5
-      }
-    },
-    "TextSizeLarge": {
-      "EnumItem": {
-        "type": "FontSize",
-        "value": 7
-      }
-    }
+    "TextSize": 14,
+    "TextSizeLarge": 24
   }
 }

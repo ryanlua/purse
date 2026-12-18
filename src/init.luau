@@ -55,7 +55,7 @@ BackpackScript.VRIsExclusive = true
 BackpackScript.VRClosesNonExclusive = true
 
 local ICON_SIZE = script:GetAttribute("SlotSize") or 60 -- ROBLOX deviation: use attributes instead of hardcoded values
-local FONT_SIZE = script:GetAttribute("TextSize") or Enum.FontSize.Size14 -- ROBLOX deviation: use attributes instead of hardcoded values
+local FONT_SIZE = script:GetAttribute("TextSize") or 14 -- ROBLOX deviation: use attributes instead of hardcoded values
 local ICON_BUFFER = 5
 
 local BACKGROUND_FADE_DEFAULT = script:GetAttribute("BackgroundTransparency") or 0.50 -- ROBLOX deviation: use attributes instead of hardcoded values
@@ -159,7 +159,7 @@ local TopbarEnabled = true
 
 if IsTenFootInterface then
 	ICON_SIZE = script:GetAttribute("SlotSizeLarge") or 100 -- ROBLOX deviation: use attributes instead of hardcoded values
-	FONT_SIZE = script:GetAttribute("TextSizeLarge") or Enum.FontSize.Size24 -- ROBLOX deviation: use attributes instead of hardcoded values
+	FONT_SIZE = script:GetAttribute("TextSizeLarge") or 24 -- ROBLOX deviation: use attributes instead of hardcoded values
 end
 
 local GamepadActionsBound = false
@@ -233,7 +233,7 @@ local function NewGui(className, objectName)
 		newGui.TextColor3 = Color3.new(1, 1, 1)
 		newGui.Text = ""
 		newGui.Font = Enum.Font.SourceSans
-		newGui.FontSize = FONT_SIZE
+		newGui.TextSize = FONT_SIZE -- ROBLOX deviation: use TextSize instead of deprecated FontSize
 		newGui.TextWrapped = true
 		if className == "TextButton" then
 			newGui.Font = Enum.Font.SourceSansBold
