@@ -48,6 +48,12 @@
       ]
     },
     "TextStrokeTransparency": 1,
+    "ToggleKey": {
+      "EnumItem": {
+        "type": "KeyCode",
+        "value": 96
+      }
+    },
     "TooltipBackgroundColor3": {
       "Color3": [
         0.4,

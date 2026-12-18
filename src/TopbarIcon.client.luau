@@ -25,7 +25,8 @@ icon:setTextFont(
 	Enum.FontStyle.Normal,
 	"Deselected"
 )
-icon:bindToggleKey(Enum.KeyCode.Backquote)
+const toggleKey: Enum.KeyCode = script.Parent:GetAttribute("ToggleKey") or Enum.KeyCode.Backquote
+icon:bindToggleKey(toggleKey)
 icon:autoDeselect(false)
 icon:setCaption("Inventory")
 

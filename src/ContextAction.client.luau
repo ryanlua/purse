@@ -13,4 +13,5 @@ const function handleAction(actionName, inputState, _inputObject)
 	end
 end
 
-ContextActionService:BindAction(ACTION_NAME, handleAction, false, Enum.KeyCode.Backquote)
+const toggleKey: Enum.KeyCode = script.Parent:GetAttribute("ToggleKey") or Enum.KeyCode.Backquote
+ContextActionService:BindAction(ACTION_NAME, handleAction, false, toggleKey)
