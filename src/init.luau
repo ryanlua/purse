@@ -56,6 +56,12 @@ BackpackScript.VRClosesNonExclusive = true
 
 local ICON_SIZE = script:GetAttribute("SlotSize") or 60 -- ROBLOX deviation: use attributes instead of hardcoded values
 local FONT_SIZE = script:GetAttribute("TextSize") or 14 -- ROBLOX deviation: use attributes instead of hardcoded values
+-- ROBLOX deviation START: use attributes instead of hardcoded values
+local FONT_FACE = script:GetAttribute("FontFace") or Font.fromEnum(Enum.Font.SourceSans)
+local FONT_FACE_BOLD = Font.new(FONT_FACE.Family, Enum.FontWeight.Bold, FONT_FACE.Style)
+local TEXT_STROKE_COLOR = script:GetAttribute("TextStrokeColor3") or Color3.new(0, 0, 0)
+local TEXT_STROKE_TRANSPARENCY = script:GetAttribute("TextStrokeTransparency") or 1
+-- ROBLOX deviation END
 local ICON_BUFFER = 5
 
 local BACKGROUND_FADE_DEFAULT = script:GetAttribute("BackgroundTransparency") or 0.50 -- ROBLOX deviation: use attributes instead of hardcoded values
@@ -232,11 +238,15 @@ local function NewGui(className, objectName)
 	if className:match("Text") then
 		newGui.TextColor3 = Color3.new(1, 1, 1)
 		newGui.Text = ""
-		newGui.Font = Enum.Font.SourceSans
+		newGui.FontFace = FONT_FACE -- ROBLOX deviation: use FontFace attribute instead of hardcoded Enum.Font
 		newGui.TextSize = FONT_SIZE -- ROBLOX deviation: use TextSize instead of deprecated FontSize
+		-- ROBLOX deviation START: apply text stroke attributes
+		newGui.TextStrokeColor3 = TEXT_STROKE_COLOR
+		newGui.TextStrokeTransparency = TEXT_STROKE_TRANSPARENCY
+		-- ROBLOX deviation END
 		newGui.TextWrapped = true
 		if className == "TextButton" then
-			newGui.Font = Enum.Font.SourceSansBold
+			newGui.FontFace = FONT_FACE_BOLD -- ROBLOX deviation: use FontFace attribute instead of hardcoded Enum.Font
 			newGui.BorderSizePixel = 1
 		end
 	end
@@ -1716,11 +1726,15 @@ local function addGamepadHint(hintImage, hintImageLarge, hintText)
 		Name = "HintText",
 		Position = UDim2.fromOffset((IsTenFootInterface and 100 or 70), 0),
 		Size = UDim2.new(1, -(IsTenFootInterface and 100 or 70), 1, 0),
-		Font = Enum.Font.SourceSansBold,
+		FontFace = FONT_FACE_BOLD, -- ROBLOX deviation: use FontFace attribute instead of hardcoded Enum.Font
 		FontSize = (IsTenFootInterface and Enum.FontSize.Size36 or Enum.FontSize.Size24),
 		BackgroundTransparency = 1,
 		Text = hintText,
 		TextColor3 = Color3.new(1, 1, 1),
+		-- ROBLOX deviation START: apply text stroke attributes
+		TextStrokeColor3 = TEXT_STROKE_COLOR,
+		TextStrokeTransparency = TEXT_STROKE_TRANSPARENCY,
+		-- ROBLOX deviation END
 		TextXAlignment = Enum.TextXAlignment.Left,
 		TextWrapped = true,
 		Parent = hintFrame,

@@ -8,6 +8,13 @@
       ]
     },
     "BackgroundTransparency": 0.5,
+    "FontFace": {
+      "Font": {
+        "family": "rbxasset://fonts/families/SourceSansPro.json",
+        "weight": "Regular",
+        "style": "Normal"
+      }
+    },
     "HotbarSlots": 10,
     "HotbarSlotsSmall": 3,
     "InventoryRows": 4,
@@ -32,6 +39,14 @@
     "SlotSizeLarge": 100,
     "TextSize": 14,
     "TextSizeLarge": 24,
+    "TextStrokeColor3": {
+      "Color3": [
+        0,
+        0,
+        0
+      ]
+    },
+    "TextStrokeTransparency": 1,
     "TooltipBackgroundColor3": {
       "Color3": [
         0.4,
