@@ -1,0 +1,29 @@
+{
+  "attributes": {
+    "BackgroundColor3": {
+      "Color3": [0.12156863, 0.12156863, 0.12156863]
+    },
+    "BackgroundTransparency": 0.5,
+    "HotbarSlots": 10,
+    "HotbarSlotsSmall": 3,
+    "InventoryRows": 4,
+    "InventoryRowsSmall": 2,
+    "SlotEquipColor3": {
+      "Color3": [0.3529412, 0.5568628, 0.9137255]
+    },
+    "SlotSize": 60,
+    "SlotSizeLarge": 100,
+    "TextSize": {
+      "EnumItem": {
+        "type": "FontSize",
+        "value": 5
+      }
+    },
+    "TextSizeLarge": {
+      "EnumItem": {
+        "type": "FontSize",
+        "value": 7
+      }
+    }
+  }
+}

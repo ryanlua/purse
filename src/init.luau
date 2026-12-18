@@ -54,19 +54,19 @@ BackpackScript.KeepVRTopbarOpen = true
 BackpackScript.VRIsExclusive = true
 BackpackScript.VRClosesNonExclusive = true
 
-local ICON_SIZE = 60
-local FONT_SIZE = Enum.FontSize.Size14
+local ICON_SIZE = script:GetAttribute("SlotSize") or 60 -- ROBLOX deviation: use attributes instead of hardcoded values
+local FONT_SIZE = script:GetAttribute("TextSize") or Enum.FontSize.Size14 -- ROBLOX deviation: use attributes instead of hardcoded values
 local ICON_BUFFER = 5
 
-local BACKGROUND_FADE_DEFAULT = 0.50
+local BACKGROUND_FADE_DEFAULT = script:GetAttribute("BackgroundTransparency") or 0.50 -- ROBLOX deviation: use attributes instead of hardcoded values
 local backgroundFade = BACKGROUND_FADE_DEFAULT * GuiService.PreferredTransparency -- ROBLOX deviation: use GuiService instead of UserGameSettings
-local BACKGROUND_COLOR = Color3.new(31 / 255, 31 / 255, 31 / 255)
+local BACKGROUND_COLOR = script:GetAttribute("BackgroundColor3") or Color3.new(31 / 255, 31 / 255, 31 / 255) -- ROBLOX deviation: use attributes instead of hardcoded values
 
 local VR_FADE_TIME = 1
 local VR_PANEL_RESOLUTION = 64
 
 local SLOT_DRAGGABLE_COLOR = Color3.new(49 / 255, 49 / 255, 49 / 255)
-local SLOT_EQUIP_COLOR = Color3.new(90 / 255, 142 / 255, 233 / 255)
+local SLOT_EQUIP_COLOR = script:GetAttribute("SlotEquipColor3") or Color3.new(90 / 255, 142 / 255, 233 / 255) -- ROBLOX deviation: use attributes instead of hardcoded values
 local SLOT_EQUIP_THICKNESS = 0.1 -- Relative
 local SLOT_FADE_LOCKED_DEFAULT = 0.50 -- Locked means undraggable
 local slotFadeLocked = SLOT_FADE_LOCKED_DEFAULT * GuiService.PreferredTransparency -- ROBLOX deviation: use GuiService instead of UserGameSettings
@@ -83,15 +83,15 @@ local ARROW_HOTKEY = Enum.KeyCode.Backquote.Value --TODO: Hookup '~' too?
 local ARROW_HOTKEY_STRING = "`"
 local ARROW_HOVER_COLOR = Color3.new(0, 162 / 255, 1)
 
-local HOTBAR_SLOTS_FULL = 10
+local HOTBAR_SLOTS_FULL = script:GetAttribute("HotbarSlots") or 10 -- ROBLOX deviation: use attributes instead of hardcoded values
 local HOTBAR_SLOTS_VR = 6
-local HOTBAR_SLOTS_MINI = 3
+local HOTBAR_SLOTS_MINI = script:GetAttribute("HotbarSlotsSmall") or 3 -- ROBLOX deviation: use attributes instead of hardcoded values
 local HOTBAR_SLOTS_WIDTH_CUTOFF = 1024 -- Anything smaller is MINI
 local HOTBAR_OFFSET_FROMBOTTOM = -30 -- Offset to make room for the Health GUI
 
-local INVENTORY_ROWS_FULL = 4
+local INVENTORY_ROWS_FULL = script:GetAttribute("InventoryRows") or 4 -- ROBLOX deviation: use attributes instead of hardcoded values
 local INVENTORY_ROWS_VR = 3
-local INVENTORY_ROWS_MINI = 2
+local INVENTORY_ROWS_MINI = script:GetAttribute("InventoryRowsSmall") or 2 -- ROBLOX deviation: use attributes instead of hardcoded values
 local INVENTORY_HEADER_SIZE = 40
 local INVENTORY_ARROWS_BUFFER_VR = 40
 
@@ -158,8 +158,8 @@ end)
 local TopbarEnabled = true
 
 if IsTenFootInterface then
-	ICON_SIZE = 100
-	FONT_SIZE = Enum.FontSize.Size24
+	ICON_SIZE = script:GetAttribute("SlotSizeLarge") or 100 -- ROBLOX deviation: use attributes instead of hardcoded values
+	FONT_SIZE = script:GetAttribute("TextSizeLarge") or Enum.FontSize.Size24 -- ROBLOX deviation: use attributes instead of hardcoded values
 end
 
 local GamepadActionsBound = false
