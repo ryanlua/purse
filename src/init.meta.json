@@ -35,6 +35,7 @@
       ]
     },
     "SlotEquipThickness": 0.1,
+    "SlotPadding": 5,
     "SlotSize": 60,
     "SlotSizeLarge": 100,
     "TextSize": 14,

@@ -62,7 +62,7 @@ local FONT_FACE_BOLD = Font.new(FONT_FACE.Family, Enum.FontWeight.Bold, FONT_FAC
 local TEXT_STROKE_COLOR = script:GetAttribute("TextStrokeColor3") or Color3.new(0, 0, 0)
 local TEXT_STROKE_TRANSPARENCY = script:GetAttribute("TextStrokeTransparency") or 1
 -- ROBLOX deviation END
-local ICON_BUFFER = 5
+local ICON_BUFFER = script:GetAttribute("SlotPadding") or 5 -- ROBLOX deviation: use attributes instead of hardcoded values
 
 local BACKGROUND_FADE_DEFAULT = script:GetAttribute("BackgroundTransparency") or 0.50 -- ROBLOX deviation: use attributes instead of hardcoded values
 local backgroundFade = BACKGROUND_FADE_DEFAULT * GuiService.PreferredTransparency -- ROBLOX deviation: use GuiService instead of UserGameSettings
