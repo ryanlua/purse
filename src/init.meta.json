@@ -12,6 +12,14 @@
     "HotbarSlotsSmall": 3,
     "InventoryRows": 4,
     "InventoryRowsSmall": 2,
+    "SearchBackgroundColor3": {
+      "Color3": [
+        0.37,
+        0.37,
+        0.37
+      ]
+    },
+    "SearchBackgroundTransparency": 0.15,
     "SlotEquipColor3": {
       "Color3": [
         0.3529412,
@@ -19,9 +27,18 @@
         0.9137255
       ]
     },
+    "SlotEquipThickness": 0.1,
     "SlotSize": 60,
     "SlotSizeLarge": 100,
     "TextSize": 14,
-    "TextSizeLarge": 24
+    "TextSizeLarge": 24,
+    "TooltipBackgroundColor3": {
+      "Color3": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "TooltipBackgroundTransparency": 0
   }
 }

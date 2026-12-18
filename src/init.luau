@@ -67,8 +67,8 @@ local VR_PANEL_RESOLUTION = 64
 
 local SLOT_DRAGGABLE_COLOR = Color3.new(49 / 255, 49 / 255, 49 / 255)
 local SLOT_EQUIP_COLOR = script:GetAttribute("SlotEquipColor3") or Color3.new(90 / 255, 142 / 255, 233 / 255) -- ROBLOX deviation: use attributes instead of hardcoded values
-local SLOT_EQUIP_THICKNESS = 0.1 -- Relative
-local SLOT_FADE_LOCKED_DEFAULT = 0.50 -- Locked means undraggable
+local SLOT_EQUIP_THICKNESS = script:GetAttribute("SlotEquipThickness") or 0.1 -- Relative -- ROBLOX deviation: use attributes instead of hardcoded values
+local SLOT_FADE_LOCKED_DEFAULT = script:GetAttribute("BackgroundTransparency") or 0.50 -- Locked means undraggable -- ROBLOX deviation: use attributes instead of hardcoded values
 local slotFadeLocked = SLOT_FADE_LOCKED_DEFAULT * GuiService.PreferredTransparency -- ROBLOX deviation: use GuiService instead of UserGameSettings
 local SLOT_BORDER_COLOR = Color3.new(1, 1, 1) -- Appears when dragging
 
@@ -100,8 +100,8 @@ local SEARCH_WIDTH = 200
 local SEARCH_TEXT = "Search"
 
 local SEARCH_TEXT_OFFSET_FROMLEFT = 0
-local SEARCH_BACKGROUND_COLOR = Color3.new(0.37, 0.37, 0.37)
-local SEARCH_BACKGROUND_FADE_DEFAULT = 0.15
+local SEARCH_BACKGROUND_COLOR = script:GetAttribute("SearchBackgroundColor3") or Color3.new(0.37, 0.37, 0.37) -- ROBLOX deviation: use attributes instead of hardcoded values
+local SEARCH_BACKGROUND_FADE_DEFAULT = script:GetAttribute("SearchBackgroundTransparency") or 0.15 -- ROBLOX deviation: use attributes instead of hardcoded values
 local searchBackgroundFade = SEARCH_BACKGROUND_FADE_DEFAULT * GuiService.PreferredTransparency -- ROBLOX deviation: use GuiService instead of UserGameSettings
 
 local DOUBLE_CLICK_TIME = 0.5
@@ -704,8 +704,8 @@ local function MakeSlot(parent, index)
 		ToolTip = NewGui("TextLabel", "ToolTip")
 		ToolTip.TextWrapped = false
 		ToolTip.TextYAlignment = Enum.TextYAlignment.Top
-		ToolTip.BackgroundColor3 = Color3.new(0.4, 0.4, 0.4)
-		ToolTip.BackgroundTransparency = 0
+		ToolTip.BackgroundColor3 = script:GetAttribute("TooltipBackgroundColor3") or Color3.new(0.4, 0.4, 0.4) -- ROBLOX deviation: use attributes instead of hardcoded values
+		ToolTip.BackgroundTransparency = script:GetAttribute("TooltipBackgroundTransparency") or 0 -- ROBLOX deviation: use attributes instead of hardcoded values
 		ToolTip.Visible = false
 		ToolTip.Parent = SlotFrame
 		SlotFrame.MouseEnter:connect(function()
