@@ -59,6 +59,7 @@ local FONT_SIZE = script:GetAttribute("TextSize") or 14 -- ROBLOX deviation: use
 -- ROBLOX deviation START: use attributes instead of hardcoded values
 local FONT_FACE = script:GetAttribute("FontFace") or Font.fromEnum(Enum.Font.SourceSans)
 local FONT_FACE_BOLD = Font.new(FONT_FACE.Family, Enum.FontWeight.Bold, FONT_FACE.Style)
+local TEXT_COLOR = script:GetAttribute("TextColor3") or Color3.new(1, 1, 1)
 local TEXT_STROKE_COLOR = script:GetAttribute("TextStrokeColor3") or Color3.new(0, 0, 0)
 local TEXT_STROKE_TRANSPARENCY = script:GetAttribute("TextStrokeTransparency") or 1
 -- ROBLOX deviation END
@@ -72,11 +73,15 @@ local VR_FADE_TIME = 1
 local VR_PANEL_RESOLUTION = 64
 
 local SLOT_DRAGGABLE_COLOR = script:GetAttribute("SlotBackgroundColor3") or Color3.new(49 / 255, 49 / 255, 49 / 255) -- ROBLOX deviation: use attributes instead of hardcoded values
+-- ROBLOX deviation START: use attributes instead of hardcoded values
+local SLOT_FADE_DRAGGABLE_DEFAULT = script:GetAttribute("SlotBackgroundTransparency") or 0
+local slotFadeDraggable = SLOT_FADE_DRAGGABLE_DEFAULT * GuiService.PreferredTransparency
+-- ROBLOX deviation END
 local SLOT_EQUIP_COLOR = script:GetAttribute("SlotEquipColor3") or Color3.new(90 / 255, 142 / 255, 233 / 255) -- ROBLOX deviation: use attributes instead of hardcoded values
 local SLOT_EQUIP_THICKNESS = script:GetAttribute("SlotEquipThickness") or 0.1 -- Relative -- ROBLOX deviation: use attributes instead of hardcoded values
 local SLOT_FADE_LOCKED_DEFAULT = script:GetAttribute("BackgroundTransparency") or 0.50 -- Locked means undraggable -- ROBLOX deviation: use attributes instead of hardcoded values
 local slotFadeLocked = SLOT_FADE_LOCKED_DEFAULT * GuiService.PreferredTransparency -- ROBLOX deviation: use GuiService instead of UserGameSettings
-local SLOT_BORDER_COLOR = Color3.new(1, 1, 1) -- Appears when dragging
+local SLOT_BORDER_COLOR = script:GetAttribute("SlotBorderColor3") or Color3.new(1, 1, 1) -- Appears when dragging -- ROBLOX deviation: use attributes instead of hardcoded values
 
 local TOOLTIP_BUFFER = 6
 local TOOLTIP_HEIGHT = 16
@@ -236,7 +241,7 @@ local function NewGui(className, objectName)
 	newGui.BorderSizePixel = 0
 	newGui.Size = UDim2.fromScale(1, 1)
 	if className:match("Text") then
-		newGui.TextColor3 = Color3.new(1, 1, 1)
+		newGui.TextColor3 = TEXT_COLOR -- ROBLOX deviation: use TextColor3 attribute instead of hardcoded Color3
 		newGui.Text = ""
 		newGui.FontFace = FONT_FACE -- ROBLOX deviation: use FontFace attribute instead of hardcoded Enum.Font
 		newGui.TextSize = FONT_SIZE -- ROBLOX deviation: use TextSize instead of deprecated FontSize
@@ -432,7 +437,7 @@ local function MakeSlot(parent, index)
 
 	local function UpdateSlotFading()
 		SlotFrame.SelectionImageObject = nil
-		SlotFrame.BackgroundTransparency = SlotFrame.Draggable and 0 or slotFadeLocked
+		SlotFrame.BackgroundTransparency = SlotFrame.Draggable and slotFadeDraggable or slotFadeLocked -- ROBLOX deviation: use SlotBackgroundTransparency attribute
 		SlotFrame.BackgroundColor3 = SlotFrame.Draggable and SLOT_DRAGGABLE_COLOR or BACKGROUND_COLOR
 	end
 
@@ -1730,7 +1735,7 @@ local function addGamepadHint(hintImage, hintImageLarge, hintText)
 		FontSize = (IsTenFootInterface and Enum.FontSize.Size36 or Enum.FontSize.Size24),
 		BackgroundTransparency = 1,
 		Text = hintText,
-		TextColor3 = Color3.new(1, 1, 1),
+		TextColor3 = TEXT_COLOR, -- ROBLOX deviation: use TextColor3 attribute instead of hardcoded Color3
 		-- ROBLOX deviation START: apply text stroke attributes
 		TextStrokeColor3 = TEXT_STROKE_COLOR,
 		TextStrokeTransparency = TEXT_STROKE_TRANSPARENCY,
@@ -2108,8 +2113,9 @@ local function OnPreferredTransparencyChanged()
 	InventoryFrame.BackgroundTransparency = backgroundFade
 
 	slotFadeLocked = SLOT_FADE_LOCKED_DEFAULT * preferredTransparency
+	slotFadeDraggable = SLOT_FADE_DRAGGABLE_DEFAULT * preferredTransparency -- ROBLOX deviation: scale SlotBackgroundTransparency with PreferredTransparency
 	for _, slot in ipairs(Slots) do
-		slot.Frame.BackgroundTransparency = slotFadeLocked
+		slot.Frame.BackgroundTransparency = slot.Frame.Draggable and slotFadeDraggable or slotFadeLocked -- ROBLOX deviation: use SlotBackgroundTransparency attribute
 	end
 
 	searchBackgroundFade = SEARCH_BACKGROUND_FADE_DEFAULT * GuiService.PreferredTransparency -- ROBLOX deviation: use GuiService instead of UserGameSettings

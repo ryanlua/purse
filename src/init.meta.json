@@ -34,6 +34,14 @@
         0.19215687
       ]
     },
+    "SlotBackgroundTransparency": 0,
+    "SlotBorderColor3": {
+      "Color3": [
+        1,
+        1,
+        1
+      ]
+    },
     "SlotEquipColor3": {
       "Color3": [
         0.3529412,
@@ -45,6 +53,13 @@
     "SlotPadding": 5,
     "SlotSize": 60,
     "SlotSizeLarge": 100,
+    "TextColor3": {
+      "Color3": [
+        1,
+        1,
+        1
+      ]
+    },
     "TextSize": 14,
     "TextSizeLarge": 24,
     "TextStrokeColor3": {
