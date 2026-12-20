@@ -6,7 +6,7 @@ Purse is a fork of the [default Roblox backpack] decoupled from the CoreGui, all
 - Developer APIs for controlling the inventory
 - Not reliant on CoreGui permissions
 
-<embed src="assets/desktop-screenshot.svg" type="image/svg+xml">
+![Screenshot of Purse with the inventory open](assets/desktop-screenshot.svg)
 
 Purse is not a major improvement over the CoreGui backpack; it is a copy of it, so developers can iterate on it themselves. There are no additional features beyond what the CoreGui backpack provides.
 

@@ -52,9 +52,6 @@ extra:
       link: https://www.figma.com/design/LijzAgQwAa6cOKEVVJMMVo
       name: Figma
 
-extra_css:
-  - stylesheets/extra.css
-
 extra_javascript:
   - javascripts/extra.js
 
