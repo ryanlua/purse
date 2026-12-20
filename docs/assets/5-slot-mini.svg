@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="904" height="448" fill="none">
-  <image width="889" height="417" x="7.5" y="15.5" clip-path="inset(0 round 76.5px)" href="phone-screenshot.png"/>
+  <image width="889" height="417" x="7.5" y="15.5" clip-path="inset(0 round 76.5px)" href="screenshot.png"/>
   <rect width="889" height="417" x="7.5" y="15.5" stroke="#000" stroke-width="15" rx="76.5"/>
   <circle cx="115" cy="75" r="22" fill="#121215" fill-opacity=".92"/>
   <path fill="#fff" d="m108.94 65 16.56 4.44L121.06 86l-16.56-4.44zm7.76 13.43 1.24-4.62-4.63-1.24-1.24 4.63z"/>
