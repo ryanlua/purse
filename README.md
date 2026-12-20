@@ -16,7 +16,7 @@
 
 Purse is a fork of the [default Roblox backpack](https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/HEAD/scripts/CoreScripts/Modules/BackpackScript.lua) decoupled from the CoreGui, allowing developers to access APIs that were previously unavailable and to modify the code.
 
-![Screenshot of Purse with the inventory open](docs/assets/screenshot.png)
+![Screenshot of Purse with the inventory open](docs/assets/desktop-screenshot.svg)
 
 For more information, see the [documentation](https://purse.luau.page/).
 

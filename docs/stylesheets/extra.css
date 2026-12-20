@@ -1,0 +1,5 @@
+/* Embed SVG images */
+.md-typeset embed[type="image/svg+xml"] {
+  display: block;
+  width: 100%;
+}
